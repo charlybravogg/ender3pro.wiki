@@ -1,4 +1,3 @@
-# Ender 3 Pro FIRMWARE Changelog
 
 ## **Marlin bugfix-2.0.x | Custom v1.1.0**
 > _Resources: https://www.reddit.com/r/Ender3Pro/comments/sqjb99/comment/hwmi8ka/?utm_source=share&utm_medium=web2x&context=3_
