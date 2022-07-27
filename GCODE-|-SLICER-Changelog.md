@@ -1,4 +1,4 @@
-## **07/27/2022**
+## **07/26/2022**
 > _Resources: https://youtu.be/iaQSXZsybl0_
 
 > Purpose: To enable gcode features for the new UBL mode activated in firmware (v1.1.0)
