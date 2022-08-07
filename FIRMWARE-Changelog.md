@@ -1,8 +1,9 @@
 ## **Marlin bugfix-2.0.x | Custom v1.1.1**
-* 1\. item 
-    * 1.1\. item
-    * 1.2\. item
-* 2\. item 
+* 1\. comment out `#define AUTO_BED_LEVELING_BILINEAR` 
+    * 1.1\. Turned off Bilinear in favor for UBL.
+* 2\. uncomment `#define AUTO_BED_LEVELING_UBL`
+* 3\. uncomment `#define G26_MESH_VALIDATION`
+    * 3.1\. G26 Test Print Utility (Highly Recommended)
 
 ---
 ## **Marlin bugfix-2.0.x | Custom v1.1.0**
@@ -14,7 +15,7 @@
 > _Resources: https://youtu.be/iaQSXZsybl0_
 * 1\. uncomment `#define BLTOUCH`
 * 2\. uncomment `#define USE_PROBE_FOR_Z_HOMING`
-* 3\. set value `#define NOZZLE_TO_PROBE_OFFSET { -44, -7, 0 }
+* 3\. set value `#define NOZZLE_TO_PROBE_OFFSET { -44, -7, 0 }`
 * 4\. uncomment `#define AUTO_BED_LEVELING_BILINEAR`
 * 5\. uncomment `#define Z_SAFE_HOMING` 
 * 6\. uncomment `#define PROBE_OFFSET_WIZARD` 
