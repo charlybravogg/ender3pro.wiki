@@ -1,10 +1,10 @@
 ## UPCOMING **Marlin bugfix-2.0.x | Custom v2.O.0** | SKR Mini E3 V3
 >_ Resources: https://www.youtube.com/watch?v=OOQBdTmYaKY&list=PLzMdfkw-dD_qEMXtu0B-0T_5SzV0ApC41&index=11&t=6s&ab_channel=3DPrintscape
-* 1\. comment out `#define AUTO_BED_LEVELING_BILINEAR` 
-    * 1.1\. Turned off Bilinear in favor for UBL.
-* 2\. uncomment `#define AUTO_BED_LEVELING_UBL`
-* 3\. uncomment `#define G26_MESH_VALIDATION`
-    * 3.1\. G26 Test Print Utility (Highly Recommended)
+* 1\. uncomment `#define EEPROM_INIT_NOW` 
+    * 1.1\. Intitialize EEPROM (onboard memory) on first boot after a new build (firmware).
+* 2\. comment out `#define MIN_SOFTWARE_ENDSTOP_Z`
+    * 2.1\. By default it does not allow you to set an Z Offset below 0.
+    * 2.2\. Commenting this out allows you to customize your Z Offset in the menu after boot.
 
 ---
 ## **Marlin bugfix-2.0.x | Custom v1.1.1**
